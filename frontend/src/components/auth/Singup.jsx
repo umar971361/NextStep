@@ -44,7 +44,7 @@ const Singup = () => {
     } 
     try {
       dispatch(setLoading(true));
-      const res = await axios.post("https://jobportal-youtube.onrender.com/api/v1/user/register", formData, {
+      const res = await axios.post("https://nextstep-rqja.onrender.com/api/v1/user/register", formData, {
         headers: {
           "Content-Type": "multipart/form-data"
         },
@@ -81,7 +81,7 @@ const Singup = () => {
               value={input.fullname}
               name="fullname"
               onChange={changeEventHandler}
-              placeholder="patel"
+              placeholder="Umar Khan"
             />
           </div>
           <div className='my-2'>
@@ -91,7 +91,7 @@ const Singup = () => {
               value={input.email}
               name="email"
               onChange={changeEventHandler}
-              placeholder="patel@gmail.com"
+              placeholder="umar971361@gmail.com"
             />
           </div>
           <div className='my-2'>
@@ -101,7 +101,7 @@ const Singup = () => {
               value={input.phoneNumber}
               name="phoneNumber"
               onChange={changeEventHandler}
-              placeholder="+918080808080"
+              placeholder="+917869632853"
             />
           </div>
           <div className='my-2'>
@@ -111,7 +111,7 @@ const Singup = () => {
               value={input.password}
               name="password"
               onChange={changeEventHandler}
-              placeholder="password"
+              placeholder="Umar81203"
             />
           </div>
           <div className='flex items-center justify-between'>

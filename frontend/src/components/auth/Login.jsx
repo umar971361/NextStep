@@ -28,7 +28,7 @@ const Login = () => {
         
         try {
             dispatch(setLoading(true));
-            const res = await axios.post("https://jobportal-youtube.onrender.com/api/v1/user/login", input, {
+            const res = await axios.post("https://nextstep-rqja.onrender.com/api/v1/user/login", input, {
                 headers: {
                     'Content-Type': 'application/json'
                 },
@@ -66,7 +66,7 @@ const Login = () => {
                             name="email"
                             value={input.email}
                             onChange={changeEventHandler}
-                            placeholder="patel@gmail.com"
+                            placeholder="umar971361@gmail.com"
                         />
                     </div>
                     <div className='my-2'>
@@ -76,7 +76,7 @@ const Login = () => {
                             name="password"
                             value={input.password}
                             onChange={changeEventHandler}
-                            placeholder="password"
+                            placeholder="Umar81203"
                         />
                     </div>
                     <RadioGroup defaultValue="comfortable" className="flex items-center gap-4 my-5">
